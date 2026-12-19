@@ -1,9 +1,9 @@
 # Pemrograman2-25183207041-Studi-Kasus2
 # Studi Kasus 2 – Interface: Sistem Pembayaran Kantin
 
-**Nama:** [Nyidia Mariska Arizona Ashari]  
-**NIM:** [25183207041]  
-**Kelas:** [PTI - 3A]
+**Nama :** [Nyidia Mariska Arizona Ashari]  
+**NIM :** [25183207041]  
+**Kelas :** [PTI - 3A]
 
 ## Deskripsi
 Program Java berbasis console untuk memproses pembayaran kantin menggunakan dua metode, yaitu tunai dan e-wallet. Program menerapkan interface `Pembayaran` menggunakan keyword `implements`. Studi kasus ini berdiri sendiri dan tidak menggunakan `extends`.
