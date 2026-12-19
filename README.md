@@ -8,12 +8,6 @@
 ## Deskripsi
 Program Java berbasis console untuk memproses pembayaran kantin menggunakan dua metode, yaitu tunai dan e-wallet. Program menerapkan interface `Pembayaran` menggunakan keyword `implements`. Studi kasus ini berdiri sendiri dan tidak menggunakan `extends`.
 
-## Class dan Interface
-- `Pembayaran`: interface yang memiliki method `void bayar(int jumlah)`.
-- `Tunai`: implements `Pembayaran` dan menampilkan pesan pembayaran tunai beserta jumlahnya.
-- `EWallet`: implements `Pembayaran` dan menampilkan pesan pembayaran e-wallet beserta jumlahnya.
-- `Main`: membuat objek `Tunai` dan `EWallet` dengan tipe referensi `Pembayaran`, kemudian memanggil method `bayar()`.
-
 ## Pertanyaan Analisis
 
 ### 1. Apa fungsi interface Pembayaran pada program ini?
